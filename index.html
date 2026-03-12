@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Avi's New Grad Site</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="bg-canvas"></canvas>
+
+  <div class="page">
+
+    <header>
+      <h1 class="name">Avi Bhadore</h1>
+      <p class="tagline">Computer Engineering New Grad</p>
+      <nav aria-label="Page sections">
+        <a href="#about">About</a>
+        <a href="#work">Work</a>
+        <!-- <a href="#projects">Projects</a> -->
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2 class="section-label">About</h2>
+      <div class="about-text">
+        <p>I'm a Canadian student graduating from Computer Engineering this June. I've had the good fortune to gain a breadth of experiences over the years. I've worked in consulting, full stack, DevOps, software development, research, electrical engineering, and education. If you're looking for someone who can think and work deeply on cross-domain problems, you should contact me! I am primarily looking for software work in interesting spaces/problems, but feel free to reach out via email regardless of how you got to this page, I'll trade a fun fact with you. 
+        </p>
+        <p> Most recently, I've finished a project related to 4D Scene Reconstruction. I'll be changing it somewhat and then open-sourcing it to hopefully get more people interested in Gaussian Splatting or try it out at least. After that, I'm getting back to working on a silly (but shockingly good?) personality test I've been helping a friend with. After that, I'm thinking of setting up a locally-hosted music streaming service.</p>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work">
+      <h2 class="section-label">Work</h2>
+      <div class="work-list">
+
+        <div class="work-item">
+          <div class="work-meta">
+            <span class="work-title">Software/DevOps Engineer </span>
+            <span class="work-org">Ford Motor Company</span>
+            <span class="work-date">Jan. 2025 – Apr 2025 </span>
+          </div>
+          <p class="work-body">I primarily set up build tools and improved an Android emulator. My team designed lower level libraries that other Ford branches depend on, so the focus was on making development easier across the board. The lesson I learnt was I should really find ways to quantize the improvements I make for my own sake...</p>
+        </div>
+
+        <div class="work-item">
+          <div class="work-meta">
+            <span class="work-title">Research Assistant </span>
+            <span class="work-org">Pearl Sullivan Engineering IDEAS Clinic</span>
+            <span class="work-date">May 2024 - Aug 2024, Sep 2025 - Dec 2025 </span>
+          </div>
+          <p class="work-body"> Designed and (partially) built an autonomous go-kart, starting with finishing up mechanical work, doing the electrical, writing the low level code, and set up work for the autonomy stack. Also worked on creating Reinforcement Learning challenges for students, creating ECE lab content, and quite a few other small things. The lesson I learnt was small teams of the right people can motivate each other to reach higher than one tries alone or in a large group. </p>
+        </div>
+
+        <div class="work-item">
+          <div class="work-meta">
+            <span class="work-title"> Hardware Engineer </span>
+            <span class="work-org">Teledyne DALSA</span>
+            <span class="work-date"> Sep 2024 - Dec 2023 </span>
+          </div>
+          <p class="work-body"> Made changes to CCD camera schematics and did research into improving I/O between camera sensor and DDR4 RAM. The lesson I learnt was that hardware requires much more care and deep knowledge compared to software. It taught me restraint in a world of "move fast and break things."  </p>
+        </div>
+
+        <div class="work-item">
+          <div class="work-meta">
+            <span class="work-title"> Software Developer </span>
+            <span class="work-org"> Grantmatch </span>
+            <span class="work-date"> Jan 2023 - Apr 2023 </span>
+          </div>
+          <p class="work-body"> Designed CI/CD pipeline for unit and integration tests. Built backend APIs and data pipelines between Postgres and the employee frontend for document creation. The lesson I learnt was the difference a strong foundation or framework can have on all activities downstream. </p>
+        </div>
+
+        <div class="work-item">
+          <div class="work-meta">
+            <span class="work-title"> Implementation Analyst </span>
+            <span class="work-org"> Grantbook </span>
+            <span class="work-date"> May 2022 - Aug 2022 </span>
+          </div>
+          <p class="work-body"> Developed APIs to collect, normalize, and process nonprofit data for a client that distributed $90M in grants. Provided technical consulting to improve NGO workflows for grant distribution. The lesson I learnt was that making code for a client is a totally new skillset compared to code you're writing for yourself. I grew a lot of experience with client interaction. A Special kudos on my site to Grantbook for having the kindest people I've met working there! </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- PROJECTS
+    <section id="projects">
+      <h2 class="section-label">Projects</h2>
+
+      <div class="project-block clearfix">
+        <figure class="img-right">
+          <img src="https://placehold.co/400x300/ede7d9/7a3b1e?text=Project+Screenshot" alt="Project screenshot">
+          <figcaption>A short caption about this one.</figcaption>
+        </figure>
+        <h3 class="project-title">Project Name</h3>
+        <p class="stack">React · Node · PostgreSQL</p>
+        <p>Describe what it does, why you built it, and what was interesting about it technically. A link to the repo is worth more than extra words.</p>
+        <a class="project-link" href="https://github.com/yourhandle" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+
+      <div class="project-block clearfix">
+        <figure class="img-left">
+          <img src="https://placehold.co/400x300/ede7d9/a0430a?text=Another+Project" alt="Project screenshot">
+          <figcaption>Another caption here.</figcaption>
+        </figure>
+        <h3 class="project-title">Another Project</h3>
+        <p class="stack">Embedded C · VHDL · KiCad</p>
+        <p>Hardware or lower-level project description. What problem did it solve? What did you learn building it?</p>
+        <a class="project-link" href="https://github.com/yourhandle" target="_blank" rel="noopener">View on GitHub →</a>
+      </div>
+
+    </section> -->
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2 class="section-label">Contact</h2>
+      <p style="margin-bottom:1.25rem; max-width:var(--measure);"> Email is probably the best way to reach out to me. </p>
+      <div class="contact-links">
+        <a href="mailto:avi.bhadore@gmail.com">avi.bhadore@gmail.com</a>
+        <a href="https://github.com/avibhadore" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/abhirup-bhadore/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+    <footer>
+      <p>As long as there are stars up above, I will always be in love!</p>
+    </footer>
+
+  </div>
+
+  <script src="stars.js"></script>
+
+</body>
+</html>

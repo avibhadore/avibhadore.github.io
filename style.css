@@ -1,0 +1,324 @@
+
+/* =====================
+   TOKENS
+===================== */
+:root {
+  --cream:     #f5f0e8;
+  --ink:       #2c2416;
+  --ink-light: #6b5c42;
+  --rust:      #a0430a;
+  --amber:     #c8830a;
+  --sienna:    #7a3b1e;
+  --measure:   68ch;
+}
+
+/* Fonts */
+@font-face {
+  font-family: title;
+  src: url(fonts/spectral/Spectral-Regular.ttf);
+}
+@font-face {
+  font-family: 'Crimson';
+  src: url('fonts/crimson/crimson-roman-webfont.woff2') format('woff2'),
+       url('fonts/crimson/crimson-roman-webfont.woff') format('woff');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+ 
+@font-face {
+  font-family: 'Crimson';
+  src: url('fonts/crimson/crimson-italic-webfont.woff2') format('woff2'),
+       url('fonts/crimson/crimson-italic-webfont.woff') format('woff');
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+ 
+@font-face {
+  font-family: 'Crimson';
+  src: url('fonts/crimson/crimson-semibold-webfont.woff2') format('woff2'),
+       url('fonts/crimson/crimson-semibold-webfont.woff') format('woff');
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+ 
+@font-face {
+  font-family: 'Crimson';
+  src: url('fonts/crimson/crimson-semibolditalic-webfont.woff2') format('woff2'),
+       url('fonts/crimson/crimson-semibolditalic-webfont.woff') format('woff');
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+ 
+@font-face {
+  font-family: 'Crimson';
+  src: url('fonts/crimson/crimson-bold-webfont.woff2') format('woff2'),
+       url('fonts/crimson/crimson-bold-webfont.woff') format('woff');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+ 
+@font-face {
+  font-family: 'Crimson';
+  src: url('fonts/crimson/crimson-bolditalic-webfont.woff2') format('woff2'),
+       url('fonts/crimson/crimson-bolditalic-webfont.woff') format('woff');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 18px; scroll-behavior: smooth; background: var(--cream); }
+
+
+/* bg  */
+#bg-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+}
+
+
+body {
+  background: transparent;
+  color: var(--ink);
+  font-family: 'Crimson', Georgia, serif;
+  line-height: 1.75;
+  min-height: 100vh;
+  position: relative;
+  z-index: 1;
+}
+
+
+.page {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 3rem 1.5rem 6rem;
+  background: var(--cream);
+  min-height: 100vh;
+}
+
+section { margin-top: 1rem; }
+
+
+header {
+  border-bottom: 2px solid var(--ink);
+  padding-bottom: 0.1rem;
+  margin-bottom: 0.5rem;
+}
+
+.name {
+  font-family: 'Crimson', Georgia, serif;
+  font-size: clamp(2.4rem, 6vw, 3.8rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+.tagline {
+  margin-top: 0.5rem;
+  font-size: 1rem;
+  font-style: italic;
+  color: var(--ink-light);
+}
+
+nav {
+  margin-top: 1.25rem;
+  display: flex;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: var(--rust);
+  text-decoration: none;
+  font-size: 0.9rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.15s;
+  padding-bottom: 1px;
+}
+
+nav a:hover { border-color: var(--rust); }
+
+nav a + a::before {
+  content: "·";
+  margin: 0 0.6rem;
+  color: var(--ink-light);
+}
+
+/* =====================
+   SECTION HEADINGS
+===================== */
+.section-label {
+  font-family: 'Crimson', Georgia, serif;
+  font-size: 1.5rem;
+  color: var(--sienna);
+  border-left: 4px solid var(--amber);
+  padding-left: 0.75rem;
+  margin-bottom: 1.75rem;
+}
+
+/* =====================
+   ABOUT
+===================== */
+.about-text { max-width: var(--measure); }
+.about-text p + p { margin-top: 1rem; }
+
+/* =====================
+   WORK
+===================== */
+.work-list { display: flex; flex-direction: column; gap: 2.5rem; }
+
+.work-item { display: grid; gap: 0.75rem; }
+
+.work-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.5rem 1rem;
+}
+
+.work-title {
+  font-family: 'Crimson', Georgia, serif;
+  font-size: 1.15rem;
+}
+
+.work-org { font-style: italic; color: var(--ink-light); font-size: 0.95rem; }
+
+.work-date {
+  font-size: 0.8rem;
+  color: var(--amber);
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  margin-left: auto;
+}
+
+.work-body { font-size: 0.95rem; max-width: var(--measure); }
+
+.work-item + .work-item {
+  padding-top: 2.5rem;
+  border-top: none;
+  position: relative
+}
+
+.work-item + .work-item::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-image: repeating-linear-gradient(
+    to right,
+    #d4c9b2 0px,
+    #d4c9b2 10px,
+    transparent 10px,
+    transparent 16px
+  );
+}
+
+/* =====================
+   FLOATED IMAGES
+===================== */
+.img-left, .img-right {
+  width: 45%;
+  margin-bottom: 1rem;
+}
+
+.img-left  { float: left;  margin-right: 2rem; }
+.img-right { float: right; margin-left:  2rem; }
+
+.clearfix::after { content: ''; display: block; clear: both; }
+
+.img-left img, .img-right img {
+  width: 100%;
+  display: block;
+  filter: sepia(10%) contrast(1.02);
+  border: 1px solid #d4c9b2;
+}
+
+.img-left figcaption, .img-right figcaption {
+  margin-top: 0.4rem;
+  font-size: 0.8rem;
+  font-style: italic;
+  color: var(--ink-light);
+}
+
+@media (max-width: 540px) {
+  .img-left, .img-right {
+    float: none; width: 100%; margin: 0 0 1.5rem 0;
+  }
+}
+
+/* =====================
+   PROJECTS
+===================== */
+.stack {
+  font-size: 0.82rem;
+  color: var(--amber);
+  letter-spacing: 0.03em;
+  margin: 0.3rem 0 0.75rem;
+}
+
+.project-title {
+  font-family: 'Crimson', Georgia, serif;
+  font-size: 1.1rem;
+  margin-bottom: 0.2rem;
+}
+
+.project-link {
+  display: inline-block;
+  margin-top: 0.75rem;
+  color: var(--rust);
+  border-bottom: 1px solid var(--rust);
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.project-link:hover { color: var(--sienna); border-color: var(--sienna); }
+
+.project-block + .project-block { margin-top: 3.5rem; }
+
+/* =====================
+   CONTACT
+===================== */
+.contact-links { display: flex; flex-wrap: wrap; gap: 1rem; }
+
+.contact-links a {
+  color: var(--rust);
+  text-decoration: none;
+  font-size: 0.95rem;
+  border-bottom: 1px solid var(--rust);
+  padding-bottom: 1px;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.contact-links a:hover { color: var(--sienna); border-color: var(--sienna); }
+
+/* =====================
+   FOOTER
+===================== */
+footer {
+  margin-top: 5rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #d4c9b2;
+  font-size: 0.8rem;
+  color: var(--ink-light);
+  font-style: italic;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 500px) {
+  .work-date { margin-left: 0; }
+}
+
