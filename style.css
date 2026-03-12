@@ -106,7 +106,7 @@ body {
   min-height: 100vh;
 }
 
-section { margin-top: 1rem; }
+section { margin-top: 1.25rem; }
 
 
 header {
@@ -141,17 +141,23 @@ nav a {
   font-size: 0.9rem;
   letter-spacing: 0.04em;
   text-transform: uppercase;
-  border-bottom: 1px solid transparent;
-  transition: border-color 0.15s;
+  text-decoration: underline;
+  text-decoration-color: transparent;
+  text-underline-offset: 3px;
+  transition: text-decoration-color 0.15s;
   padding-bottom: 1px;
 }
 
-nav a:hover { border-color: var(--rust); }
+nav a:hover {
+  text-decoration-color: var(--rust);
+}
 
 nav a + a::before {
   content: "·";
   margin: 0 0.6rem;
   color: var(--ink-light);
+  text-decoration: none;
+  display: inline-block;
 }
 
 /* =====================
@@ -164,6 +170,26 @@ nav a + a::before {
   border-left: 4px solid var(--amber);
   padding-left: 0.75rem;
   margin-bottom: 1.75rem;
+}
+
+section + section {
+  position: relative;
+}
+
+section + section::before {
+  content: '';
+  position: absolute;
+  top: -0.5rem;
+  left: 0;
+  right: 0;
+  height: 2px;
+  background-image: repeating-linear-gradient(
+    to right,
+    #d4c9b2 0px,
+    #d4c9b2 10px,
+    transparent 10px,
+    transparent 16px
+  );
 }
 
 /* =====================
@@ -205,25 +231,10 @@ nav a + a::before {
 
 .work-item + .work-item {
   padding-top: 2.5rem;
-  border-top: none;
-  position: relative
+   border-top: 1px dashed #d4c9b2;
 }
 
-.work-item + .work-item::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 2px;
-  background-image: repeating-linear-gradient(
-    to right,
-    #d4c9b2 0px,
-    #d4c9b2 10px,
-    transparent 10px,
-    transparent 16px
-  );
-}
+
 
 /* =====================
    FLOATED IMAGES
